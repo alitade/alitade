@@ -3,7 +3,7 @@
 **Galih Indra Rukmana** · Senior Software Programmer di [Next IT](https://next-it.co.id) (PT Niaga Expert Teknologi), Bandung.
 
 Full-stack developer yang memimpin implementasi teknis proyek aplikasi, mendampingi tim developer,
-dan mengajar siswa SMK lewat program **Next Skill**.
+dan mengajar siswa SMK lewat program **[Next Skill](https://nextskill.id/)**.
 
 🌐 **Compro:** https://alitade.github.io/alitade/  
 ✉️ **Email:** [galih@next-it.co.id](mailto:galih@next-it.co.id)
