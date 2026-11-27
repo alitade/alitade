@@ -15,6 +15,7 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - Memimpin dan mendampingi tim developer
 
 ### Proyek pilihan
+- CodeLab SMK (Next Skill): aplikasi belajar coding berbasis AI untuk siswa SMK, PWA + ekstensi VS Code
 - [Alkeba](https://alkeba.id): toko online alat kebersihan, terhubung ke ERP Odoo dan API B2B
 - [Mahir Matematika](https://mahirmatematika.com): platform belajar matematika anak (Next.js)
 - [Link Study Center](https://linkstudycenter.com): website lembaga pendidikan anak (WordPress)
@@ -23,7 +24,7 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - [Nextawk](https://nextawk.com): platform WhatsApp Business multi-organisasi (Go + Vue)
 - Next SaaS E-commerce: platform toko online multi-tenant (Go, Vue, Next.js)
 - Gateway Pihak Ketiga: penghubung webhook vendor ke produk Next IT (Go)
-- Sedula · Urside Labs: asisten keuangan pribadi berbasis suara dan AI (Flutter + FastAPI), dalam pengembangan
+- Sedula · Urside Labs: aplikasi Android asisten keuangan berbasis suara dan AI (Flutter + FastAPI); saya memegang sisi teknis
 
 ### Teknologi
 `PHP` `Go` `Python` `JavaScript` `Next.js` `React` `Odoo` `PostgreSQL` `Linux` `nginx` `Git`
