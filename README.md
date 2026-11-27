@@ -27,7 +27,7 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - Sedula · Urside Labs: aplikasi Android asisten keuangan berbasis suara dan AI (Flutter + FastAPI); saya memegang sisi teknis
 
 ### Teknologi
-`PHP` `Go` `Python` `JavaScript` `Next.js` `React` `Odoo` `PostgreSQL` `Linux` `nginx` `Git`
+`PHP` `Go` `Python` `TypeScript` `Dart` `Next.js` `React` `Vue` `Laravel` `Fastify` `FastAPI` `Flutter` `Odoo` `PostgreSQL` `Redis` `Docker` `Linux` `nginx` `Git`
 
 ### Untuk siswa SMK
 Halaman compro di atas dibuat dengan alat yang sama dengan yang kita pakai di kelas:
