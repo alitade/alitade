@@ -19,6 +19,7 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - [Mahir Matematika](https://mahirmatematika.com): platform belajar matematika anak (Next.js)
 - [Link Study Center](https://linkstudycenter.com): website lembaga pendidikan anak (WordPress)
 - [SIA Universitas Sangga Buana YPKP](https://sia.usbypkp.ac.id): sistem informasi akademik kampus
+- LMS universitas: platform kuliah online dengan pembayaran, forum, dan sertifikat terverifikasi
 - Sedula · Urside Labs: asisten keuangan pribadi berbasis suara dan AI (Flutter + FastAPI), dalam pengembangan
 
 ### Teknologi
