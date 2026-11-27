@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galih Indra Rukmana · Senior Software Programmer</title>
+  <meta name="description" content="Galih Indra Rukmana, Senior Software Programmer di Next IT (PT Niaga Expert Teknologi). Membangun aplikasi untuk bisnis dan berbagi ilmu ke siswa SMK.">
+  <meta name="theme-color" content="#550675">
+  <meta property="og:title" content="Galih Indra Rukmana · Senior Software Programmer">
+  <meta property="og:description" content="Membangun aplikasi untuk bisnis dan berbagi ilmu ke siswa SMK.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23550675'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EGI%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* Tema mengikuti next-it.co.id: Poppins, putih + ungu muda, ungu #550675 sebagai warna utama */
+    :root {
+      --primary: #550675;
+      --primary-2: #7a2fa6;
+      --primary-soft: #f5f3ff;
+      --cyan: #00f0ff;
+      --yellow: #fbbb08;
+      --ink: #18181b;
+      --ink-2: #364153;
+      --muted: #6a7282;
+      --line: #e4e4e7;
+      --surface: #ffffff;
+      --zinc: #f4f4f5;
+      --code-bg: #121318;
+      --font: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--surface); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; }
+    a { color: inherit; }
+    .container { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
+    .section { padding-block: 88px; }
+    .bg-soft { background: var(--primary-soft); }
+    .bg-zinc { background: var(--zinc); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--primary); }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--primary); border-radius: 2px; }
+    h1, h2, h3 { margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+    h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.15; font-weight: 700; }
+    h3 { font-size: 18px; font-weight: 600; line-height: 1.35; }
+    p { margin: 0; }
+    .lead { font-size: 17px; color: var(--ink-2); max-width: 62ch; }
+    .section-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: 44px; }
+
+    /* Navigasi */
+    header.nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.9); backdrop-filter: saturate(160%) blur(10px); border-bottom: 1px solid var(--line); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; }
+    .mark { width: 36px; height: 36px; border-radius: 10px; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; }
+    .nav-links { display: flex; gap: 4px; }
+    .nav-links a { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--ink-2); padding: 8px 14px; border-radius: 10px; transition: background .2s, color .2s; }
+    .nav-links a:hover { background: rgba(85,6,117,.08); color: var(--primary); }
+
+    /* Tombol */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 12px; font-size: 15px; font-weight: 500; text-decoration: none; transition: box-shadow .2s, transform .1s, background .2s; border: 1px solid transparent; }
+    .btn:active { transform: scale(.98); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { box-shadow: 0 12px 24px -8px rgba(85,6,117,.45); }
+    .btn-ghost { background: #fff; color: var(--primary); border-color: rgba(85,6,117,.25); }
+    .btn-ghost:hover { background: rgba(85,6,117,.06); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; padding-block: 72px 96px; }
+    .hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -180px; top: -220px; background: radial-gradient(circle, rgba(122,47,166,.16), transparent 65%); pointer-events: none; }
+    .hero::after { content: ""; position: absolute; width: 360px; height: 360px; left: -140px; bottom: -180px; background: radial-gradient(circle, rgba(0,240,255,.12), transparent 65%); pointer-events: none; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+    .hero h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.05; font-weight: 700; margin-block: 18px 22px; }
+    .hero h1 .accent { color: var(--primary); }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .hero .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; font-size: 14px; color: var(--muted); }
+    .hero .meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); display: inline-block; }
+
+    /* Kartu kode di hero */
+    .code-card { background: var(--code-bg); border-radius: 18px; box-shadow: 0 30px 60px -20px rgba(85,6,117,.45); overflow: hidden; min-width: 0; }
+    .code-top { display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .code-top i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .code-top .file { margin-left: 10px; font-family: var(--mono); font-size: 12.5px; color: #9f9fa9; }
+    pre.code { margin: 0; padding: 22px 22px 26px; font-family: var(--mono); font-size: 13.5px; line-height: 1.75; color: #e4e4e7; overflow-x: auto; }
+    .k { color: #c084fc; } .s { color: #67e8f9; } .n { color: var(--yellow); } .c { color: #71717a; } .p { color: #9f9fa9; }
+
+    /* Tentang */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+    .about-text { display: flex; flex-direction: column; gap: 16px; color: var(--ink-2); font-size: 16px; }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .fact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 4px; }
+    .fact b { font-size: 15px; font-weight: 600; }
+    .fact span { font-size: 14px; color: var(--muted); }
+
+    /* Yang dikerjakan */
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 12px; transition: box-shadow .25s, border-color .25s, transform .25s; }
+    .card:hover { border-color: rgba(85,6,117,.3); box-shadow: 0 20px 40px -20px rgba(85,6,117,.35); transform: translateY(-2px); }
+    .icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(85,6,117,.08); color: var(--primary); display: grid; place-items: center; }
+    .icon svg { width: 22px; height: 22px; }
+    .card p { color: var(--ink-2); font-size: 15px; }
+
+    /* Teknologi */
+    .stack { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .stack-group { background: var(--surface); border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+    .stack-group h3 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { font-size: 14px; font-weight: 500; padding: 6px 12px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); border: 1px solid rgba(85,6,117,.12); }
+
+    /* Next IT */
+    .org-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .org { border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
+    .org-dark { background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: #fff; }
+    .org-dark p { color: rgba(255,255,255,.85); }
+    .org-light { background: var(--surface); border: 1px solid var(--line); }
+    .org-light p { color: var(--ink-2); }
+    .org-logo { height: 34px; width: auto; align-self: flex-start; background: #fff; border-radius: 8px; padding: 6px 10px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 28px; margin-top: auto; }
+    .stat b { display: block; font-size: 30px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .stat span { font-size: 13px; opacity: .85; }
+    .org-light .stat b { color: var(--primary); }
+    .org .note { font-size: 12.5px; opacity: .75; }
+
+    /* Mengajar */
+    .teach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .topics { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+    .topics li { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; }
+    .topics .num { width: 40px; height: 40px; border-radius: 12px; background: var(--primary); color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 15px; }
+    .topics b { display: block; font-weight: 600; }
+    .topics span { font-size: 14.5px; color: var(--ink-2); }
+    .terminal { background: var(--code-bg); border-radius: 18px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(18,19,24,.6); min-width: 0; }
+    .terminal pre { margin: 0; padding: 22px; font-family: var(--mono); font-size: 13.5px; line-height: 1.8; color: #e4e4e7; overflow-x: auto; }
+    .terminal .prompt { color: var(--cyan); }
+    .terminal .ok { color: #86efac; }
+    .caption { font-size: 14px; color: var(--muted); margin-top: 14px; }
+
+    /* Pesan */
+    .message { position: relative; border-radius: 24px; padding: clamp(28px, 5vw, 56px); background: var(--code-bg); color: #f4f4f5; overflow: hidden; }
+    .message::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 90% 0%, rgba(122,47,166,.45), transparent 70%), radial-gradient(400px 240px at 0% 100%, rgba(0,240,255,.14), transparent 70%); pointer-events: none; }
+    .message > * { position: relative; }
+    .message .eyebrow { color: var(--yellow); }
+    .message .eyebrow::before { background: var(--yellow); }
+    .message h2 { margin-block: 14px 22px; color: #fff; }
+    .message .body { display: flex; flex-direction: column; gap: 14px; max-width: 64ch; color: #d4d4d8; font-size: 16.5px; }
+    .message .sign { margin-top: 26px; font-weight: 600; color: #fff; }
+    .message .sign span { display: block; font-weight: 400; font-size: 14px; color: #9f9fa9; }
+
+    /* Kontak */
+    .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    footer { border-top: 1px solid var(--line); padding-block: 28px; font-size: 14px; color: var(--muted); }
+    footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    /* Animasi muncul halus; konten tetap terlihat tanpa JavaScript */
+    .reveal { transition: opacity .6s ease, transform .6s ease; }
+    .js .reveal.pending { opacity: 0; transform: translateY(14px); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal, .card { transition: none; } .js .reveal.pending { opacity: 1; transform: none; } }
+
+    @media (max-width: 900px) {
+      .hero-grid, .about-grid, .teach-grid, .org-grid { grid-template-columns: 1fr; gap: 36px; }
+      .stack { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .section { padding-block: 64px; }
+    }
+    @media (max-width: 600px) {
+      .cards, .facts { grid-template-columns: 1fr; }
+      .hero { padding-block: 48px 64px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Kembali ke atas"><span class="mark">GI</span><span>Galih Indra Rukmana</span></a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#next-it">Next IT</a>
+      <a href="#mengajar">Mengajar</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-primary" href="#kontak" style="padding:9px 18px;font-size:14px">Hubungi</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Senior Software Programmer · Next IT</span>
+        <h1>Membangun aplikasi untuk bisnis, <span class="accent">berbagi ilmunya</span> ke generasi berikutnya.</h1>
+        <p class="lead">Saya Galih, full-stack developer di Next IT. Sehari-hari saya memimpin implementasi teknis proyek aplikasi, mendampingi tim developer, dan sesekali masuk kelas untuk mengajar siswa SMK.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#keahlian">Lihat keahlian</a>
+          <a class="btn btn-ghost" href="https://github.com/alitade" target="_blank" rel="noopener">GitHub saya</a>
+        </div>
+        <div class="meta">
+          <span><i class="dot"></i>Bandung, Jawa Barat</span>
+          <span><i class="dot" style="background:var(--cyan)"></i>PHP · Go · Python · Next.js</span>
+        </div>
+      </div>
+      <div class="code-card reveal" aria-label="Profil singkat dalam bentuk kode">
+        <div class="code-top">
+          <i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+          <span class="file">profile.js</span>
+        </div>
+<pre class="code"><span class="k">const</span> galih = {
+  nama: <span class="s">"Galih Indra Rukmana"</span>,
+  peran: <span class="s">"Senior Software Programmer"</span>,
+  kantor: <span class="s">"Next IT · PT Niaga Expert Teknologi"</span>,
+  bahasa: [<span class="s">"PHP"</span>, <span class="s">"Go"</span>, <span class="s">"Python"</span>, <span class="s">"JavaScript"</span>],
+  framework: [<span class="s">"Next.js"</span>, <span class="s">"Odoo"</span>],
+  fokus: [<span class="s">"aplikasi bisnis"</span>, <span class="s">"ERP"</span>, <span class="s">"server"</span>],
+  mengajar: <span class="k">true</span>,
+};
+
+<span class="c">// motto</span>
+galih.<span class="n">belajar</span>() <span class="p">&amp;&amp;</span> galih.<span class="n">berbagi</span>();</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section class="section bg-soft" id="tentang">
+    <div class="container about-grid">
+      <div class="section-head reveal" style="margin:0">
+        <span class="eyebrow">Tentang saya</span>
+        <h2>Programmer yang senang membereskan masalah nyata.</h2>
+      </div>
+      <div class="reveal" style="display:flex;flex-direction:column;gap:28px">
+        <div class="about-text">
+          <p>Saya bekerja sebagai Senior Software Programmer di Next IT, software house di Bandung. Pekerjaan saya mencakup seluruh perjalanan sebuah aplikasi: merancang, menulis kode di sisi depan dan belakang, menyambungkannya dengan sistem lain, sampai menjaga server tempat aplikasi itu berjalan.</p>
+          <p>Di luar proyek, saya mendampingi developer yang lebih muda di tim, dan lewat program Next Skill ikut mengajar langsung di sekolah.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>Full-stack</b><span>Frontend, backend, dan database</span></div>
+          <div class="fact"><b>Memimpin teknis</b><span>Implementasi berbagai proyek aplikasi</span></div>
+          <div class="fact"><b>Mentor tim</b><span>Mendampingi developer di Next IT</span></div>
+          <div class="fact"><b>Guru tamu</b><span>Program Next Skill untuk SMK</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yang dikerjakan -->
+  <section class="section" id="keahlian">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Yang saya kerjakan</span>
+        <h2>Dari baris kode pertama sampai aplikasi berjalan di server.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg></div>
+          <h3>Aplikasi web</h3>
+          <p>Membangun aplikasi web dan sistem internal perusahaan, dari tampilan dengan Next.js sampai API dan logika bisnis dengan PHP, Go, atau Python.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2"/></svg></div>
+          <h3>ERP dan integrasi sistem</h3>
+          <p>Mengembangkan dan merawat sistem ERP berbasis Odoo, serta menyambungkannya dengan toko online, aplikasi kasir, dan layanan pembayaran lewat API.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+          <h3>Server dan infrastruktur</h3>
+          <p>Menjaga aplikasi tetap hidup: server Linux, nginx, PostgreSQL, backup harian, keamanan, dan pengaturan domain lewat Cloudflare.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 11a3 3 0 1 0 0-6M21 20a6 6 0 0 0-4-5.6"/></svg></div>
+          <h3>Memimpin dan mendampingi tim</h3>
+          <p>Memecah proyek jadi tugas yang jelas, meninjau kode, dan membantu developer baru berkembang lewat kerja nyata.</p>
+        </article>
+      </div>
+
+      <div class="stack" style="margin-top:20px">
+        <div class="stack-group reveal">
+          <h3>Bahasa pemrograman</h3>
+          <div class="chips"><span class="chip">PHP</span><span class="chip">Go</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span></div>
+        </div>
+        <div class="stack-group reveal">
+          <h3>Framework dan platform</h3>
+          <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Odoo</span><span class="chip">REST API</span></div>
+        </div>
+        <div class="stack-group reveal">
+          <h3>Infrastruktur dan alat</h3>
+          <div class="chips"><span class="chip">Linux</span><span class="chip">nginx</span><span class="chip">PostgreSQL</span><span class="chip">Git &amp; GitHub</span><span class="chip">Cloudflare</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next IT & Next Skill -->
+  <section class="section bg-zinc" id="next-it">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Tempat saya berkarya</span>
+        <h2>Next IT dan Next Skill</h2>
+      </div>
+      <div class="org-grid">
+        <div class="org org-dark reveal">
+          <img class="org-logo" src="https://next-it.co.id/logo-next.png" alt="Logo Next IT" onerror="this.remove()">
+          <h3 style="font-size:22px">Next IT</h3>
+          <p>Software house di Bandung (PT Niaga Expert Teknologi) yang membantu perusahaan membangun aplikasi web, mobile, dan sistem internal dengan proses kerja yang terukur.</p>
+          <div class="stats">
+            <div class="stat"><b>5+</b><span>tahun berjalan</span></div>
+            <div class="stat"><b>50+</b><span>proyek</span></div>
+            <div class="stat"><b>30+</b><span>klien aktif</span></div>
+          </div>
+          <a class="btn" href="https://next-it.co.id" target="_blank" rel="noopener" style="background:#fff;color:var(--primary);align-self:flex-start">Kunjungi next-it.co.id</a>
+        </div>
+        <div class="org org-light reveal">
+          <span class="eyebrow">Program pendidikan</span>
+          <h3 style="font-size:22px">Next Skill</h3>
+          <p>Bootcamp IT gratis dari Next IT untuk siswa dan guru SMK. Tujuannya sederhana: membawa cara kerja industri ke ruang kelas, supaya lulusan SMK siap masuk dunia kerja.</p>
+          <div class="stats">
+            <div class="stat"><b>2020</b><span>berjalan sejak</span></div>
+            <div class="stat"><b>20+</b><span>SMK mitra</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mengajar -->
+  <section class="section" id="mengajar">
+    <div class="container teach-grid">
+      <div class="reveal">
+        <span class="eyebrow">Mengajar di SMK</span>
+        <h2 style="margin-top:12px">Guru tamu di SMK PGRI Solokan Jeruk</h2>
+        <p class="lead" style="margin-top:16px">Bersama siswa kelas 10 PPLG, kami belajar cara kerja developer sungguhan: menyimpan kode dengan Git, menerbitkan website sendiri, dan berpikir seperti programmer.</p>
+        <ul class="topics">
+          <li><span class="num">1</span><div><b>Konsep Git</b><span>Kenapa developer butuh Git, dan bedanya dengan GitHub.</span></div></li>
+          <li><span class="num">2</span><div><b>Membuat compro</b><span>Mengubah template HTML, CSS, dan JavaScript jadi website pribadi.</span></div></li>
+          <li><span class="num">3</span><div><b>Commit, push, dan GitHub Pages</b><span>Website kalian online gratis dan bisa dibuka dari HP mana pun.</span></div></li>
+          <li><span class="num">4</span><div><b>Algoritma</b><span>Membongkar "otak" game tebak angka dengan flowchart dan binary search.</span></div></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="terminal" aria-label="Contoh perintah Git untuk menerbitkan halaman ini">
+          <div class="code-top">
+            <i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+            <span class="file">Git Bash</span>
+          </div>
+<pre><span class="prompt">$</span> git add index.html
+<span class="prompt">$</span> git commit -m "Compro Galih"
+<span class="ok">[main] Compro Galih · 1 file changed</span>
+<span class="prompt">$</span> git push origin main
+<span class="ok">To github.com:alitade/alitade.git</span>
+<span class="ok">   main -&gt; main</span>
+<span class="prompt">$</span> <span class="c"># Settings → Pages → Deploy from branch: main</span>
+<span class="ok">✓ Situs online di alitade.github.io/alitade</span></pre>
+        </div>
+        <p class="caption">Halaman ini dibuat dengan alat yang sama dengan yang kalian pakai di kelas: HTML, CSS, sedikit JavaScript, Git, dan GitHub Pages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pesan -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="message reveal">
+        <span class="eyebrow">Untuk siswa SMK PGRI Solokan Jeruk</span>
+        <h2>Terima kasih sudah belajar bersama.</h2>
+        <div class="body">
+          <p>Hari ini hari terakhir saya mengajar di kelas kalian. Website yang kalian buat dan terbitkan sendiri adalah bukti bahwa kalian sudah bisa melakukan hal yang dikerjakan developer setiap hari.</p>
+          <p>Jangan berhenti di sini. Ubah website itu, tambahkan proyek baru, simpan setiap perubahan dengan Git. Lama-lama GitHub kalian akan jadi portofolio yang bisa ditunjukkan saat melamar kerja atau magang.</p>
+          <p>Kalau mentok, itu wajar. Cari tahu, coba lagi, dan jangan malu bertanya.</p>
+        </div>
+        <p class="sign">Galih Indra Rukmana<span>Next IT · Next Skill</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="section bg-soft" id="kontak">
+    <div class="container contact">
+      <div class="reveal" style="display:flex;flex-direction:column;gap:10px;max-width:560px">
+        <span class="eyebrow">Kontak</span>
+        <h2>Mau lanjut belajar atau ngobrol soal proyek?</h2>
+        <p class="lead">Ikuti GitHub saya untuk melihat kode dan proyek terbaru, atau kunjungi Next IT untuk kerja sama.</p>
+      </div>
+      <div class="links reveal">
+        <a class="btn btn-primary" href="https://github.com/alitade" target="_blank" rel="noopener">github.com/alitade</a>
+        <a class="btn btn-ghost" href="https://next-it.co.id" target="_blank" rel="noopener">next-it.co.id</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year">2026</span> Galih Indra Rukmana</span>
+    <span>Dibuat dengan HTML, CSS &amp; JavaScript · Terbit di GitHub Pages</span>
+  </div>
+</footer>
+
+<script>
+  // Tahun di footer diisi otomatis
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Animasi muncul saat digulir; tanpa JavaScript semua konten tetap tampil
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.remove('pending'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight) return; // yang sudah terlihat tidak disembunyikan
+      el.classList.add('pending');
+      io.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>

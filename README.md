@@ -1,0 +1,21 @@
+# Halo, saya Galih 👋
+
+**Galih Indra Rukmana** · Senior Software Programmer di [Next IT](https://next-it.co.id) (PT Niaga Expert Teknologi), Bandung.
+
+Full-stack developer yang memimpin implementasi teknis proyek aplikasi, mendampingi tim developer,
+dan mengajar siswa SMK lewat program **Next Skill**.
+
+🌐 **Compro:** https://alitade.github.io/alitade/
+
+### Yang saya kerjakan
+- Aplikasi web dan sistem internal perusahaan
+- ERP berbasis Odoo dan integrasi sistem lewat API
+- Server Linux, nginx, PostgreSQL, dan Cloudflare
+- Memimpin dan mendampingi tim developer
+
+### Teknologi
+`PHP` `Go` `Python` `JavaScript` `Next.js` `React` `Odoo` `PostgreSQL` `Linux` `nginx` `Git`
+
+### Untuk siswa SMK
+Halaman compro di atas dibuat dengan alat yang sama dengan yang kita pakai di kelas:
+HTML, CSS, JavaScript, Git, dan GitHub Pages. Kodenya ada di [`index.html`](index.html), silakan dipelajari.
