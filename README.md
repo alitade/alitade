@@ -5,7 +5,8 @@
 Full-stack developer yang memimpin implementasi teknis proyek aplikasi, mendampingi tim developer,
 dan mengajar siswa SMK lewat program **Next Skill**.
 
-🌐 **Compro:** https://alitade.github.io/alitade/
+🌐 **Compro:** https://alitade.github.io/alitade/  
+✉️ **Email:** [galih@next-it.co.id](mailto:galih@next-it.co.id)
 
 ### Yang saya kerjakan
 - Aplikasi web dan sistem internal perusahaan
