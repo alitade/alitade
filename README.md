@@ -21,7 +21,7 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - [Link Study Center](https://linkstudycenter.com): website lembaga pendidikan anak (WordPress)
 - [SIA Universitas Sangga Buana YPKP](https://sia.usbypkp.ac.id): sistem informasi akademik kampus
 - LMS universitas: platform kuliah online dengan pembayaran, forum, dan sertifikat terverifikasi
-- [Nextawk](https://nextawk.com): platform WhatsApp Business multi-organisasi (Go + Vue)
+- [Nextawk](https://nextawk.com): platform WhatsApp Business multi-organisasi (Go + Vue), bersama Pratomo Bowo
 - Next SaaS E-commerce: platform toko online multi-tenant (Go, Vue, Next.js)
 - Gateway Pihak Ketiga: penghubung webhook vendor ke produk Next IT (Go)
 - Sedula · Urside Labs: aplikasi Android asisten keuangan berbasis suara dan AI (Flutter + FastAPI); saya memegang sisi teknis
