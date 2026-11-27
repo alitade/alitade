@@ -104,6 +104,13 @@
     .icon svg { width: 22px; height: 22px; }
     .card p { color: var(--ink-2); font-size: 15px; }
 
+    /* Proyek pilihan */
+    .project .tag { align-self: flex-start; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--primary-2); }
+    .project h3 { font-size: 20px; }
+    .project .chips { margin-top: 4px; }
+    .project .visit { margin-top: auto; padding-top: 8px; font-weight: 600; font-size: 14.5px; color: var(--primary); text-decoration: none; overflow-wrap: anywhere; }
+    .project .visit:hover { text-decoration: underline; }
+
     /* Teknologi */
     .stack { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .stack-group { background: var(--surface); border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
@@ -180,6 +187,7 @@
     <nav class="nav-links" aria-label="Navigasi utama">
       <a href="#tentang">Tentang</a>
       <a href="#keahlian">Keahlian</a>
+      <a href="#proyek">Proyek</a>
       <a href="#next-it">Next IT</a>
       <a href="#mengajar">Mengajar</a>
       <a href="#kontak">Kontak</a>
@@ -291,6 +299,46 @@ galih.<span class="n">belajar</span>() <span class="p">&amp;&amp;</span> galih.<
           <h3>Infrastruktur dan alat</h3>
           <div class="chips"><span class="chip">Linux</span><span class="chip">nginx</span><span class="chip">PostgreSQL</span><span class="chip">Git &amp; GitHub</span><span class="chip">Cloudflare</span></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyek pilihan -->
+  <section class="section bg-soft" id="proyek">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Proyek pilihan</span>
+        <h2>Aplikasi nyata yang dipakai orang setiap hari.</h2>
+      </div>
+      <div class="cards">
+        <article class="card project reveal">
+          <span class="tag">E-commerce · ERP</span>
+          <h3>Alkeba</h3>
+          <p>Toko online alat kebersihan untuk rumah tangga dan profesional. Websitenya terhubung ke ERP Odoo untuk stok dan penjualan, plus API B2B untuk mitra, berjalan di server Linux di belakang Cloudflare.</p>
+          <div class="chips"><span class="chip">Next.js</span><span class="chip">Odoo</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">Cloudflare</span></div>
+          <a class="visit" href="https://alkeba.id" target="_blank" rel="noopener">alkeba.id ↗</a>
+        </article>
+        <article class="card project reveal">
+          <span class="tag">Platform belajar</span>
+          <h3>Mahir Matematika</h3>
+          <p>Aplikasi web untuk program belajar matematika anak dari Link Study Center, dibangun sebagai aplikasi Next.js dengan antarmuka Material UI.</p>
+          <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Material UI</span></div>
+          <a class="visit" href="https://mahirmatematika.com" target="_blank" rel="noopener">mahirmatematika.com ↗</a>
+        </article>
+        <article class="card project reveal">
+          <span class="tag">Website lembaga</span>
+          <h3>Link Study Center</h3>
+          <p>Website lembaga pendidikan anak: sekolah Montessori, homeschooling, kelas Mahir Matematika, blog, dan toko, yang bisa dikelola sendiri oleh tim lembaga.</p>
+          <div class="chips"><span class="chip">WordPress</span><span class="chip">Elementor</span><span class="chip">PHP</span></div>
+          <a class="visit" href="https://linkstudycenter.com" target="_blank" rel="noopener">linkstudycenter.com ↗</a>
+        </article>
+        <article class="card project reveal">
+          <span class="tag">Sistem informasi kampus</span>
+          <h3>SIA Universitas Sangga Buana YPKP</h3>
+          <p>Sistem Informasi Akademik untuk mahasiswa dan staf kampus: login akun, data akademik, dan layanan administrasi perkuliahan.</p>
+          <div class="chips"><span class="chip">PHP</span><span class="chip">Yii</span><span class="chip">jQuery</span><span class="chip">SQL</span></div>
+          <a class="visit" href="https://sia.usbypkp.ac.id" target="_blank" rel="noopener">sia.usbypkp.ac.id ↗</a>
+        </article>
       </div>
     </div>
   </section>

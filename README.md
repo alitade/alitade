@@ -14,6 +14,12 @@ dan mengajar siswa SMK lewat program **Next Skill**.
 - Server Linux, nginx, PostgreSQL, dan Cloudflare
 - Memimpin dan mendampingi tim developer
 
+### Proyek pilihan
+- [Alkeba](https://alkeba.id): toko online alat kebersihan, terhubung ke ERP Odoo dan API B2B
+- [Mahir Matematika](https://mahirmatematika.com): platform belajar matematika anak (Next.js)
+- [Link Study Center](https://linkstudycenter.com): website lembaga pendidikan anak (WordPress)
+- [SIA Universitas Sangga Buana YPKP](https://sia.usbypkp.ac.id): sistem informasi akademik kampus
+
 ### Teknologi
 `PHP` `Go` `Python` `JavaScript` `Next.js` `React` `Odoo` `PostgreSQL` `Linux` `nginx` `Git`
 
